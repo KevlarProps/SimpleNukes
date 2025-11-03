@@ -1,0 +1,20 @@
+name: SimpleNukes
+version: '1.0-SNAPSHOT'
+main: kevlar.simpleNukes.SimpleNukes
+api-version: '1.21'
+commands:
+  simplenukes:
+    description: Main command for SimpleNukes
+    usage: /<command> <give|reload> [item-name]
+    permission: simplenukes.use
+    permission-message: You don't have permission to use this command.
+permissions:
+  simplenukes.use:
+    description: Allows use of SimpleNukes commands
+    default: op
+  simplenukes.give:
+    description: Allows giving nuke items
+    default: op
+  simplenukes.reload:
+    description: Allows reloading the plugin configuration
+    default: op

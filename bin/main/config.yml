@@ -1,0 +1,66 @@
+# SimpleNukes Configuration
+# You can define multiple custom nuke items here
+
+items:
+  # Example nuke item - you can add more by adding new keys under "items:"
+  nuke:
+    # Material type for the item
+    material: TNT
+    
+    # Optional: Custom model data for texture packs/resource packs
+    # Remove this line if you don't want custom model data
+    custom-model-data: 1
+    
+    # Display name with color codes (use & for color codes)
+    display-name: "&c&lNuclear Device"
+    
+    # Lore (description) of the item - use & for color codes
+    lore:
+      - "&7Right-click on the ground to activate"
+      - "&4&lDANGER: This item will kill entities!"
+    
+    # Radius (in blocks) to kill entities
+    kill-radius: 50
+    
+    # Radius (in blocks) to apply potion effects
+    effect-radius: 30
+    
+    # Potion effects to apply (all will be invisible/ambient unless specified)
+    potion-effects:
+      # Effect type (e.g., POISON, WITHER, SLOWNESS, etc.)
+      POISON:
+        amplifier: 4  # Level of the effect (0 = level 1, 1 = level 2, etc.)
+        duration: 200  # Duration in ticks (20 ticks = 1 second)
+        ambient: true  # Makes effect particles less visible
+        particles: false  # Whether to show particles (set to false for invisible)
+        icon: false  # Whether to show icon in inventory HUD
+      WITHER:
+        amplifier: 2
+        duration: 300
+        ambient: true
+        particles: false
+        icon: false
+      SLOWNESS:
+        amplifier: 10
+        duration: 400
+        ambient: true
+        particles: false
+        icon: false
+
+  # Example of a second nuke item - you can duplicate this structure for more items
+  # mini_nuke:
+  #   material: FIREWORK_STAR
+  #   custom-model-data: 2
+  #   display-name: "&e&lMini Nuke"
+  #   lore:
+  #     - "&7A smaller version"
+  #   kill-radius: 20
+  #   effect-radius: 15
+  #   potion-effects:
+  #     POISON:
+  #       amplifier: 2
+  #       duration: 100
+  #       ambient: true
+  #       particles: false
+  #       icon: false
+
